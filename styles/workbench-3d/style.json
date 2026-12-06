@@ -1,0 +1,16 @@
+{
+ "slug": "workbench-3d",
+ "num": "RF1",
+ "en": "Workbench 3D Explainer",
+ "cn": "工作台 3D 讲解",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "Why Your Phone Battery Gets Worse",
+ "film_cn": "为什么手机电池越用越差",
+ "line": "Toy-like low-poly 3D on a maker's workbench: every claim becomes an object you can take apart, stack, pour or weigh against a bus.",
+ "line_cn": "工作台上的低多边形 3D 小物件：每个论点都变成可以拆开、堆叠、倾倒或与校车比大小的实物。",
+ "uses": ["Tech explainers", "DSA & algorithms", "System design", "What's inside", "Science shorts"],
+ "dur": 26,
+ "three": true,
+ "needs": []
+}

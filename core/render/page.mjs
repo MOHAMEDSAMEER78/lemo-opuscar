@@ -54,6 +54,20 @@ export async function openDemo(dir, { w = 1920, h = 1080, q = '', warnings = fal
   browsers.add(browser);
   const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
   await page.addInitScript(WATCH_GL_LOST);
+  if (!gl) {
+    await page.addInitScript(() => {
+      window.__NO_DRAW = true;
+      const noop = () => {};
+      for (const C of [window.WebGLRenderingContext, window.WebGL2RenderingContext]) {
+        if (!C) continue;
+        C.prototype.drawArrays = noop;
+        C.prototype.drawElements = noop;
+        C.prototype.clear = noop;
+        if (C.prototype.drawArraysInstanced) C.prototype.drawArraysInstanced = noop;
+        if (C.prototype.drawElementsInstanced) C.prototype.drawElementsInstanced = noop;
+      }
+    });
+  }
   const log = [];   // recent errors, printed together if READY is slow to arrive
   const note = s => { log.push(s); if (log.length > 8) log.shift(); console.error(s); };
   page.on('console', m => {

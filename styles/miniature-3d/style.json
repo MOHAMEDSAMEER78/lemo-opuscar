@@ -1,0 +1,23 @@
+{
+ "slug": "miniature-3d",
+ "num": "RF3",
+ "en": "3D Miniature Explainer",
+ "cn": "3D 微缩解说",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "Where Your Message Goes",
+ "film_cn": "你的消息去了哪里",
+ "line": "Any idea built as a tiny model world and shot like a tilt-shift photo: rounded toy objects on diorama islands, soft sun, real lens blur, a gliding camera.",
+ "line_cn": "把任何概念做成移轴摄影般的微缩模型世界：圆润玩具物件、微缩岛景、柔和阳光与真实景深，镜头一路滑行。",
+ "uses": [
+  "3D Motion Graphics",
+  "Tech & AI Explainers",
+  "How Things Work",
+  "Systems & Processes",
+  "Product & Startup Stories"
+ ],
+ "dur": 20,
+ "three": true,
+ "dark": false,
+ "needs": []
+}

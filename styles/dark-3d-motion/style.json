@@ -1,0 +1,23 @@
+{
+ "slug": "dark-3d-motion",
+ "num": "RF2",
+ "en": "Dark 3D Motion Graphics",
+ "cn": "暗黑 3D 动态图形",
+ "category_en": "3D & Miniature",
+ "category_cn": "立体微缩",
+ "film": "One File Froze the Sky",
+ "film_cn": "一个文件冻结整片天空",
+ "line": "Pitch-black studio void with glowing 3D motion graphics in continuous camera flow: obsidian glass slabs, 3D networks, volumetric charts, and neon data arcs.",
+ "line_cn": "纯黑工作室空间中的 3D 动效：黑曜石玻璃模块、3D 节点网络、立体数据柱与霓虹光弧，镜头全程流动穿梭。",
+ "uses": [
+  "3D Motion Graphics",
+  "Tech & AI Explainers",
+  "Data & Systems",
+  "Viral Dark Reels",
+  "Finance & Maps"
+ ],
+ "dur": 24,
+ "three": true,
+ "dark": true,
+ "needs": []
+}
